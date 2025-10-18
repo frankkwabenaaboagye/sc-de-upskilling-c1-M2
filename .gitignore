@@ -1,0 +1,96 @@
+# Python Data Engineering .gitignore
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+build/
+dist/
+eggs/
+*.egg-info/
+pip-wheel-metadata/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+envs/
+.venv.bak/
+
+# PyInstaller
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+.pytest_cache/
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+# Data, outputs, and large artifacts (keep tracked files by explicitly adding them)
+data/
+raw_data/
+processed/
+outputs/
+output/
+export/
+logs/
+tmp/
+temp/
+*.log
+
+# Model / serialized artifacts
+models/
+model/
+*.h5
+*.pkl
+*.joblib
+*.pt
+*.ckpt
+
+# Databases
+*.sqlite3
+*.db
+*.db-journal
+
+# Credentials and config containing secrets
+.env
+.env.*
+secrets.*
+credentials.json
+config.yml
+config.yaml
+
+# Editor / OS files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.DS_Store
+Thumbs.db
+
+# Documentation build
+docs/_build/
+
+# Misc
+*.coverage
+*.cache
+*.bak
+
+# Keep empty folders if needed
+!.gitkeep
