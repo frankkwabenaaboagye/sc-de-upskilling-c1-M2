@@ -138,7 +138,7 @@ def main():
         print("TMDB Client initialized successfully")
         
         # Test with a single movie
-        test_movie = client.fetch_movie_data(299534)  # Avatar: The Way of Water
+        test_movie = client.fetch_movie_data(299534)  # Avatar: Endgame
         if test_movie:
             print(f"Test successful: {test_movie['title']}")
         else:
